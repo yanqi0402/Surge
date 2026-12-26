@@ -1,27 +1,14 @@
-# Apple Intelligence / Siri / iCloud
+# Apple Intelligence、Siri 与搜索
+# https://support.apple.com/zh-cn/101555
+# App Store、系统更新与 iCloud 由后续 Apple 规则处理。
 
-# 建议整组同出口
+# Apple 智能扩展与专用云计算
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
 
-DOMAIN-SUFFIX,apple.com
-
-DOMAIN-SUFFIX,icloud.com
-
-DOMAIN-SUFFIX,icloud-content.com
-
-DOMAIN-SUFFIX,apple-cloudkit.com
-
-DOMAIN-SUFFIX,mzstatic.com
-
-DOMAIN-SUFFIX,aaplimg.com
-
-DOMAIN-SUFFIX,cdn-apple.com
-
-DOMAIN,appsto.re
-
-# Siri 相关
-
+# Siri、听写与搜索
 DOMAIN-SUFFIX,siri.apple.com
-
 DOMAIN-SUFFIX,guzzoni.apple.com
-
 DOMAIN-SUFFIX,smoot.apple.com
