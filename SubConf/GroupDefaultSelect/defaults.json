@@ -8,7 +8,7 @@
     "surgeBuild": "11270",
     "scriptName": "group_default_export"
   },
-  "selectionCount": 21,
+  "selectionCount": 22,
   "selections": {
     "Proxy": "🇭🇰Po0_GZ_CS-RFC_HK_T1_01",
     "BOIL_HKT-ProxyGroup": "🇭🇰🏠BOIL_HKT500-GZ_CS-RFC_HK_T1_01",
@@ -29,6 +29,7 @@
     "Microsoft": "DIRECT",
     "JD": "DIRECT",
     "TikTok": "🇯🇵🏠Po0_SH_CS-RFC_JP_CO_01-Lisa_JP_01",
+    "Japan List": "Lisa_JP",
     "Global": "Proxy",
     "Final": "Proxy"
   }
