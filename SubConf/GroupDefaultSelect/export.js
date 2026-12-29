@@ -15,6 +15,7 @@ var DEFAULT_GROUPS = [
   "Microsoft",
   "JD",
   "TikTok",
+  "日本家宽",
   "Japan List",
   "Global",
   "Final"
